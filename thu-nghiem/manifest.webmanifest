@@ -1,0 +1,20 @@
+{
+  "name": "TiraAI 3D Office",
+  "short_name": "TiraAI",
+  "description": "TiraAI Multi-Domain AI OS & 3D Office",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#062B38",
+  "background_color": "#041020",
+  "lang": "vi",
+  "id": "/",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
