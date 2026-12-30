@@ -491,5 +491,5 @@ function frame(){
 addEventListener('resize',()=>{ renderer.setSize(innerWidth,innerHeight); applyFrustum(); });
 document.getElementById('loading').remove();
 frame();
-window.__full={scene,mergeStats,renderer,E, SIGNS:SIGNS.map(s=>({text:s.text,r:+s.g.rotation.y.toFixed(3)})), cards:CARDS.length, merged:buckets.size, removed:toRemove.length};
+window.__full={camState:()=>({px:+camera.position.x.toFixed(2),py:+camera.position.y.toFixed(2),pz:+camera.position.z.toFixed(2),tx:+controls.target.x.toFixed(2),ty:+controls.target.y.toFixed(2),tz:+controls.target.z.toFixed(2),viewH:+viewH.toFixed(2)}),scene,mergeStats,renderer,E, SIGNS:SIGNS.map(s=>({text:s.text,r:+s.g.rotation.y.toFixed(3)})), cards:CARDS.length, merged:buckets.size, removed:toRemove.length};
 window.__done=true;
